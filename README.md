@@ -22,6 +22,8 @@ Running the script again replaces the old rule instead of adding a duplicate.
 
 Press **Ctrl + Shift + N** in-game to open the network graph. The top left shows the server's IP address with a short server code in brackets next to it. Press the same keys again to close it.
 
+The Saudi server shows up as **GMEC2**. If you see that code, you're on the server this script is meant to block.
+
 Use it to check your server region before and after running the script. If you still land on a Middle East server, note the IP and code and [open an issue](https://github.com/CodingDominus/overwatch-middle-east-blocker/issues) so the list can be updated.
 
 ## How to undo it
