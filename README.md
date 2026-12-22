@@ -18,6 +18,12 @@ It adds one outbound Windows Firewall rule named `Block OW Middle East`. The rul
 
 Running the script again replaces the old rule instead of adding a duplicate.
 
+## Check which server you're on
+
+Press **Ctrl + Shift + N** in-game to open the network graph. The top left shows the server's IP address with a short server code in brackets next to it. Press the same keys again to close it.
+
+Use it to check your server region before and after running the script. If you still land on a Middle East server, note the IP and code and [open an issue](https://github.com/CodingDominus/overwatch-middle-east-blocker/issues) so the list can be updated.
+
 ## How to undo it
 
 Open PowerShell as administrator and run:
