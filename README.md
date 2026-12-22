@@ -36,3 +36,7 @@ You can also delete the rule under **Outbound Rules** in *Windows Defender Firew
 - The IP ranges were checked against [Google's published list](https://www.gstatic.com/ipranges/cloud.json) on 2026-12-22. They can change, so if it stops working, the list may need an update.
 
 Not affiliated with or endorsed by Blizzard Entertainment. Use at your own risk.
+
+## License
+
+[MIT](LICENSE)
